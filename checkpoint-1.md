@@ -1,0 +1,9 @@
+# Checkpoint Artifact - Choice 1
+## Community building
+
+This checkpoint artifact is a reflection on the community and team building efforts I made throughout the semester but especially during sprints one and two. 
+
+My main priority during the first sprints was to get to know my developers - both personally and professionally/technically - and to promote a comfortable environemnt for them to get to know me and my expectations for their work. My PR reviews during this period were purposely quite nitpicky, and I made sure to explicitly note my preferences around things like formatting, commenting, etc. This paid off throughout the semester; being explicit on these details early on led to less and less instances where I needed to comment on them in future PRs. I also encouraged developers to continually speak up on their personal preferences e.g. frontend vs. backend work etc. Having an understanding of who enjoys/is skilled in what made planning for sprints much easier.
+
+Getting to know our clients and their wants/needs for the products was another major priority during these sprints. My professional history with the GeoEnricher clients admittedly took some of the pressure off of this for me; I know that they 
+trust my output and are very easy-going & friendly. I met with the RepoExplorer clients after each of the first two sprints. I pretty quickly came to understand what they wanted/needed from our team, especially after speaking with Juanita, the original creator of the project. Although formal communication was relatively sparse after the first couple sprints, the team maintained regular and effective written communication with each client throughout the entirity of the semester. 

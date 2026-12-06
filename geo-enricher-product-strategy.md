@@ -10,78 +10,37 @@
 
 ## Executive Summary
 
-[2-3 paragraph overview: What is this product? Who is it for? What
-problem does it solve? What's your key strategic direction?]
+GeoEnricher is a no-frills web application that enables users to upload and enrich a file containing valid US addresses with data from the Census Geocoder API and ACS (American Community Survey) dataset. The product was born out of a need for SLU's office of enrollment to access geographic/demographic data from students' addresses. 
 
 ## Product Vision
 
 ### Vision Statement
 
-[One sentence: What does success look like for this product in 1-2
-years?]
+In 1-2 years, success for GeoEnricher looks like the application being stable and actively used by SLU's office of enrollment. 
 
 ### Mission
 
-[One sentence: Why does this product exist? What user need does it
-serve?]
+This product exists to query geographic/demographic data from a provided address(es).
 
 ### Success Criteria
 
-- [Measurable outcome 1]
+- Can reliably and quickly run the pipeline for files with 5000+ rows 
 
-- [Measurable outcome 2]
-
-- [Measurable outcome 3]
+- Reliably allows the client to run the pipeline whenever needed
 
 ## User Research and Needs
 
 ### Target Users
 
-**Primary:** [Who are they? What are their characteristics?]
+**Primary:** Data analysts from SLU's office of enrollment
 
-**Secondary:** [Other user groups if applicable]
+**Secondary:** Other users interested in querying demographic data from addresses
 
 ### User Needs and Pain Points
 
-1. **[Pain Point]:** [Description and impact]
-
-2. **[Pain Point]:** [Description and impact]
-
-3. **[Pain Point]:** [Description and impact]
-
-### User Personas (if applicable)
-
-**[Persona Name]**
-
-- **Background:** [Role, context, experience level]
-
-- **Goals:** [What they're trying to achieve]
-
-- **Frustrations:** [What's blocking them]
-
-- **How our product helps:** [Specific value]
-
-### Research Methods
-
-- [e.g., User interviews: 5 interviews with target users]
-
-- [e.g., Surveys: 50 responses]
-
-- [e.g., Analytics review: Existing usage patterns]
-
-- [e.g., Competitive analysis: 3 similar products]
+1. **Upload file size:** Users will upload very large files; must optimize for this
 
 ## Market and Competitive Analysis
-
-### Existing Solutions
-
-1. **[Competitor/Alternative]**
-
-- Strengths: [What they do well]
-
-- Weaknesses: [What they don't do well]
-
-- Our differentiation: [How we're different/better]
 
 ### Market Opportunity
 
@@ -92,79 +51,56 @@ market/technology/user needs?]
 
 ### Value Proposition
 
-[For (target users), who (user need/pain point), our product is a
-(product category) that (key benefit). Unlike (alternatives), our
-product (unique differentiator).]
+For analysts needing to obtain geographic/demographic data from large datasets of, GeoEnricher does so reliably and quickly. 
 
 ### Key Features and Benefits
 
-1. **[Feature]:** [User benefit and why it matters]
+1. **ACS Tables:** Able to query data from several American Community Survey tables
 
-2. **[Feature]:** [User benefit and why it matters]
+2. **File Enrichment:** Retain original file format and append new fields to end
 
-3. **[Feature]:** [User benefit and why it matters]
+3. **Single address input:** For quickly querying/exploring ACS data
 
 ## Product Roadmap
 
-### Current Release (Sprint [X])
+### Current Release
 
-**Theme:** [What's the focus?]
+**Theme:** Optimization
 
 **Key Features:**
 
-- [Feature 1]: [Status]
+- Column headers: In Progress
 
-- [Feature 2]: [Status]
+- Responsive styling: In Progress
 
-- [Feature 3]: [Status]
+- Large dataset optimization: Not Started
 
 ### Next Release (Sprint [Y])
 
-**Theme:** [What's the focus?]
-
-**Planned Features:**
-
-- [Feature 1]
-
-- [Feature 2]
-
-- [Feature 3]
+**Theme:** Large Dataset Optimization
 
 ### Future (Beyond Current Iteration)
 
-**Theme:** [Strategic direction]
+**Theme:** Exploring other data
 
 **Ideas for exploration:**
 
-- [Feature/capability]
+- Offer more ACS tables
 
-- [Feature/capability]
-
-- [Feature/capability]
-
-### Not on Roadmap (and why)
-
-- [Feature]: [Reason we're not doing this]
-
-- [Feature]: [Reason we're not doing this]
-
-## Technical Approach
+- Explore other data sources to add as enrichment options
 
 ### Architecture Overview
-
-[High-level: What's the tech stack? What are the major components?]
+- Docker
+- Postgres
+- Backend: Express (Typescript)
+- Frontend: React (Typescript)
 
 ### Technical Constraints
 
-- [Constraint and how it shapes the product]
+- Large ACS database dump
+    - Solved by extracting out only used tables
 
-- [Constraint and how it shapes the product]
-
-### Technical Risks
-
-1. **[Risk]:** [Mitigation strategy]
-
-2. **[Risk]:** [Mitigation strategy]
+- External Geocoder API queries bottleneck large datasets
 
 ## Go-to-Market and Adoption
 
@@ -174,38 +110,14 @@ product (unique differentiator).]
 
 ### User Onboarding
 
-[How will new users learn to use the product effectively?]
-
-### Success Metrics
-
-- [Metric]: [Target value]
-
-- [Metric]: [Target value]
-
-- [Metric]: [Target value]
+Intuitive UX - tech lead can provide demonstrations when needed
 
 ## Risks and Mitigation
 
-1. **[Risk]**
+1. **Large datasets will cause issues**
 
-- Impact: [High/Medium/Low]
+- Impact: High
 
-- Probability: [High/Medium/Low]
+- Probability: High
 
-- Mitigation: [What you'll do about it]
-
-## Open Questions
-
-- [Question you still need to answer]
-
-- [Question you still need to answer]
-
-## Appendix
-
-### Research Data
-
-[Link to user interview notes, survey results, etc.]
-
-### Decision Log
-
-[Major strategic decisions and rationale]
+- Mitigation: Our work on this project next semester will address this

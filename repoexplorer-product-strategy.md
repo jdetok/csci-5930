@@ -10,8 +10,11 @@
 
 ## Executive Summary
 
-[2-3 paragraph overview: What is this product? Who is it for? What
-problem does it solve? What's your key strategic direction?]
+RepoExplorer is an open-source repository browser developed by Open Source with SLU. It is a fork of the original RepoExplorer project developed by the UC OSPO Network.
+
+The project builds a modern web architecture around the original work by providing an interactive web application that makes open-source repository and organization data easier to access, explore, and understand. Users can interact with dashboards, charts, tables, and filters to identify trends and gain insights into open-source software.
+
+In addition, the project includes a Typescript CLI rebuild of the RepoFinder project; this will allow for continuous updates of the project data. 
 
 ## Product Vision
 
